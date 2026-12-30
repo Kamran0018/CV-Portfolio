@@ -15,7 +15,7 @@ const PROJECT_DETAILS = {
             'Implemented cart management, order previews, confirmation-based ordering, and budget controls, targeting 40% improved ordering efficiency through conversational interactions.'
         ],
         tech: ['Python', 'Django', 'LangGraph', 'MCP', 'Groq API', 'SQLite', 'SQLAlchemy'],
-        github: 'https://github.com/Kamran0018'
+        github: 'https://github.com/Kamran0018/Twiggy-Genie'
     },
     agentsql: {
         title: 'AgentSQL',
@@ -30,7 +30,7 @@ const PROJECT_DETAILS = {
             "Integrated 5 data sources (CSV, Excel, SQLite, PostgreSQL, and MySQL) with automated query correction, achieving 52/52 passing test cases across the project's test suite."
         ],
         tech: ['Python', 'Django', 'LangGraph', 'Groq API', 'SQLAlchemy', 'SQLGlot', 'Chart.js'],
-        github: 'https://github.com/Kamran0018'
+        github: 'https://github.com/Kamran0018/AgentSQL'
     },
     studyrag: {
         title: 'StudyRAG',
@@ -45,7 +45,7 @@ const PROJECT_DETAILS = {
             'Introduced an evidence-based confidence scoring mechanism with a 0–100% score to assess answer support and identify potentially unsupported responses.'
         ],
         tech: ['Python', 'Django', 'Groq API', 'RAG', 'PyPDF', 'python-docx', 'SQLite'],
-        github: 'https://github.com/Kamran0018'
+        github: 'https://github.com/Kamran0018/studyrag'
     },
     laptop: {
         title: 'Laptop Price Predictor',
@@ -60,7 +60,7 @@ const PROJECT_DETAILS = {
             'Deployed a Scikit-learn model for laptop price prediction, achieving an R² score of 80.73%.'
         ],
         tech: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Streamlit'],
-        github: 'https://github.com/Kamran0018'
+        github: 'https://github.com/Kamran0018/Laptop-price-Predictor'
     }
 };
 
@@ -330,15 +330,25 @@ document.addEventListener('DOMContentLoaded', () => {
     const certModal = document.getElementById('certModal');
     const certModalImg = document.getElementById('certModalImg');
     const certModalTitle = document.getElementById('certModalTitle');
+    const certModalPdf = document.getElementById('certModalPdf');
 
     document.querySelectorAll('.view-cert-btn').forEach(btn => {
         btn.addEventListener('click', () => {
             const src = btn.getAttribute('data-cert');
             const title = btn.getAttribute('data-cert-title') || 'Certificate';
+            const pdf = btn.getAttribute('data-cert-pdf');
             if (!src || !certModal || !certModalImg) return;
             certModalImg.src = src;
             certModalImg.alt = title;
             if (certModalTitle) certModalTitle.textContent = title;
+            if (certModalPdf) {
+                if (pdf) {
+                    certModalPdf.href = pdf;
+                    certModalPdf.hidden = false;
+                } else {
+                    certModalPdf.hidden = true;
+                }
+            }
             openModal(certModal);
         });
     });
