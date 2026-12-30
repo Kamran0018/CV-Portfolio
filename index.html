@@ -4,818 +4,993 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Md Kamran Ansari | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Md Kamran Ansari | AI, ML &amp; Full-Stack Developer</title>
+    <meta name="description"
+        content="Portfolio of Md Kamran Ansari — B.Tech Computer Science &amp; Engineering student building LangGraph multi-agent workflows, MCP integrations, RAG systems, machine learning apps, and Django full-stack solutions.">
+    <meta name="keywords"
+        content="Md Kamran Ansari, Generative AI, LangGraph, MCP, RAG, Machine Learning, Python, Django, React, Streamlit, SQL, Portfolio">
+    <meta name="author" content="Md Kamran Ansari">
+    <meta name="theme-color" content="#07080c">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Md Kamran Ansari | AI, ML &amp; Full-Stack Developer">
+    <meta property="og:description"
+        content="Explore AI-powered multi-agent systems (TwiggyGenie, AgentSQL), RAG research tools (StudyRAG), and ML applications built by Md Kamran Ansari.">
+    <meta property="og:url" content="https://kamrancv.vercel.app/">
+    <meta property="og:image" content="assets/My_Pic.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Md Kamran Ansari | AI, ML &amp; Full-Stack Developer">
+    <meta name="twitter:description"
+        content="B.Tech CSE student specializing in Generative AI, multi-agent workflows, machine learning, and Python/Django development.">
+
+    <!-- Inline SVG Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090d'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='34' fill='%23d4af37'%3EK.%3C/text%3E%3C/svg%3E">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
     <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=3.1">
 </head>
 
 <body id="top">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
     <!-- Live Background Animation -->
-    <canvas id="bg-canvas"></canvas>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
     <!-- Navigation -->
-    <nav class="navbar">
-        <a href="#home" class="logo">Kamran<span>.</span></a>
-        <ul class="nav-links">
-            <li><a href="#home" class="active">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#cv">CV</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#certifications">Certifications</a></li>
-            <li><a href="#achievements">Achievements</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h3 class="greeting reveal">Hello, I am</h3>
-            <h1 class="name reveal">Md Kamran Ansari</h1>
-            <h2 class="role reveal">And I'm a <span class="typing-text"></span></h2>
-            <p class="description reveal">I am a Computer Science student passionate about transforming data
-                into meaningful insights and building efficient software solutions. With experience in
-                Python, Machine Learning, and Full-Stack Development, I enjoy solving real-world problems
-                and continuously learning new technologies..</p>
-            </p>
-
-            <div class="social-links reveal">
-                <a href="https://www.linkedin.com/in/kamran-ansari01/" target="_blank" aria-label="LinkedIn"><i
-                        class="fab fa-linkedin-in"></i></a>
-                <a href="https://github.com/Kamran0018" target="_blank" aria-label="GitHub"><i
-                        class="fab fa-github"></i></a>
-                <a href="mailto:mdkamran7506@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    <header>
+        <nav class="navbar" aria-label="Primary navigation">
+            <a href="#home" class="logo">Kamran<span>.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#training">Training</a></li>
+                <li><a href="#certifications">Certificates</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="cv.html" class="nav-cv-btn">
+                    <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+                    <span>CV</span>
+                </a>
+                <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation menu"
+                    aria-expanded="false" aria-controls="navLinks">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
             </div>
+        </nav>
+    </header>
 
-            <div class="action-buttons reveal">
-                <a href="#contact" class="btn btn-primary">Hire Me</a>
-            </div>
-        </div>
-
-        <div class="hero-visual reveal">
-            <div class="blob-wrapper">
-                <div class="blob"></div>
-                <div class="profile-img-container">
-                    <img src="assets\My_Pic.jpeg" alt="Md Kamran Ansari Profile" class="profile-img">
-                </div>
-            </div>
-        </div>
-
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about-section section-padding">
-        <div class="wrapper">
-            <div class="section-heading-left reveal">
-                <h2 class="section-title-left">About Me</h2>
-            </div>
-
-            <div class="about-container">
-
-                <div class="about-text-content reveal">
-                    <h3 class="about-subtitle">Computer Science Student & Application Developer</h3>
-                    <p class="about-description">
-                        I am currently pursuing my <strong>B.Tech in Computer Science and Engineering</strong> with a
-                        minor specialization in Data Science. I am passionate about building modern and efficient web
-                        applications while applying strong problem-solving and analytical skills.
-                    </p>
-                    <p class="about-description">
-                        I work with technologies such as HTML, CSS, JavaScript, Python, and C++, and I focus on writing
-                        clean, scalable, and maintainable code. Along with application development, I have a strong
-                        interest in <strong>Data analysis</strong> and using data-driven insights to solve real-world
-                        problems. My goal is to grow as a software developer and contribute to impactful and innovative
-                        technology solutions
-                    </p>
-
-                    <div class="about-focus-grid">
-                        <div class="focus-card glass-card">
-                            <i class="fas fa-brain"></i>
-                            <h4>Problem Solving</h4>
-                            <p>Analyzing complex tasks and breaking them into manageable solutions.</p>
-                        </div>
-                        <div class="focus-card glass-card">
-                            <i class="fas fa-layer-group"></i>
-                            <h4>Full-Stack Development</h4>
-                            <p>Building scalable applications from database to user interface.</p>
-                        </div>
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-inner wrapper">
+                <div class="hero-content">
+                    <div class="availability-pill hero-enter">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        <span>B.Tech CSE &bull; Lovely Professional University</span>
                     </div>
 
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <span class="stat-count">10+</span>
-                            <span class="stat-label">Projects Completed</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-count">5+</span>
-                            <span class="stat-label">Certifications</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-count">100+</span>
-                            <span class="stat-label">DSA Problems</span>
-                        </div>
+                    <h1 class="name hero-enter">
+                        <span class="greeting-inline">Hello, I&rsquo;m</span>
+                        Md Kamran Ansari
+                    </h1>
+
+                    <h2 class="role hero-enter">
+                        I build as a <span class="typing-text" aria-live="polite">Multi-Agent AI Developer</span>
+                    </h2>
+
+                    <p class="description hero-enter">
+                        Computer Science &amp; Engineering student designing <strong>LangGraph multi-agent workflows</strong>,
+                        <strong>MCP tool integrations</strong>, <strong>Retrieval-Augmented Generation (RAG)</strong> systems,
+                        and <strong>Scikit-learn ML applications</strong> using Python, Django, Groq API, and SQL.
+                    </p>
+
+                    <div class="action-buttons hero-enter">
+                        <a href="#projects" class="btn btn-primary">
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> View Projects
+                        </a>
+                        <a href="cv.html" class="btn btn-secondary">
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg> View / Print CV
+                        </a>
+                        <a href="#contact" class="btn btn-ghost">
+                            Contact Me
+                        </a>
+                    </div>
+
+                    <div class="social-links hero-enter">
+                        <a href="https://www.linkedin.com/in/kamran-ansari01/" target="_blank"
+                            rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn">
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                        <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub profile" title="GitHub">
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                        </a>
+                        <a href="mailto:mdkamran7506@gmail.com" aria-label="Send email to Md Kamran Ansari"
+                            title="mdkamran7506@gmail.com">
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </a>
+                        <a href="tel:+918709054237" aria-label="Call Md Kamran Ansari" title="+91-8709054237">
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Clean zero-overlap portrait card (all labels sit below image in normal flow) -->
+                <div class="hero-visual hero-enter">
+                    <div class="hero-portrait-wrap" id="heroTiltCard">
+                        <div class="hero-aura" aria-hidden="true"></div>
+                        <figure class="hero-portrait-card">
+                            <div class="hero-photo-frame">
+                                <img src="assets/My_Pic.jpeg" alt="Portrait of Md Kamran Ansari" class="profile-img">
+                            </div>
+                            <figcaption class="hero-card-footer">
+                                <div class="hero-card-meta">
+                                    <span class="hero-card-title">Md Kamran Ansari</span>
+                                    <span class="hero-card-sub">CGPA 7.51 &bull; LPU</span>
+                                </div>
+                                <div class="hero-card-tags">
+                                    <span><i class="fas fa-diagram-project" aria-hidden="true"></i> LangGraph &amp; MCP</span>
+                                    <span><i class="fas fa-shield-halved" aria-hidden="true"></i> RAG &amp; SQLGlot</span>
+                                </div>
+                            </figcaption>
+                        </figure>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- CV Section -->
-    <section id="cv" class="cv-section section-padding">
-        <div class="wrapper">
-            <div class="section-heading-left reveal">
-                <h2 class="section-title-left">Download CV</h2>
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+                <span class="mouse"><span class="wheel"></span></span>
+                <span class="scroll-label">Scroll</span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="wrapper">
+                <div class="section-heading-left reveal">
+                    <span class="section-kicker">Profile</span>
+                    <h2 class="section-title-left">About Me</h2>
+                </div>
+
+                <div class="about-layout">
+                    <div class="about-text-content glass-card spotlight-card reveal">
+                        <h3 class="about-subtitle">Computer Science Student Building Practical AI &amp; Software Systems</h3>
+                        <p class="about-description">
+                            I am currently pursuing a <strong>B.Tech in Computer Science and Engineering</strong> at
+                            <strong>Lovely Professional University</strong> (Phagwara, Punjab) with a <strong>CGPA of 7.51</strong>.
+                            My work centers on combining core computer science fundamentals with modern
+                            <strong>Generative AI</strong>, <strong>Machine Learning</strong>, and backend engineering.
+                        </p>
+                        <p class="about-description">
+                            I have built multi-agent systems with <strong>LangGraph</strong> and <strong>MCP tool integration</strong>,
+                            secured text-to-SQL pipelines using <strong>SQLGlot AST parsing</strong>, architected
+                            document-grounded <strong>RAG</strong> assistants with evidence-based confidence scoring,
+                            and deployed regression models with <strong>Scikit-learn</strong> and <strong>Streamlit</strong>.
+                            I bring strong problem-solving, time management, adaptability, and team collaboration to every project.
+                        </p>
+                    </div>
+
+                    <div class="about-focus-column reveal">
+                        <div class="focus-card glass-card spotlight-card">
+                            <div class="focus-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/><path d="M8 16h.01"/><path d="M16 16h.01"/></svg></div>
+                            <div>
+                                <h4>Generative AI &amp; Multi-Agent Systems</h4>
+                                <p>LangGraph orchestration, MCP tool integration, RAG pipelines, embeddings, semantic search, and Groq API integration.</p>
+                            </div>
+                        </div>
+                        <div class="focus-card glass-card spotlight-card">
+                            <div class="focus-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div>
+                            <div>
+                                <h4>Machine Learning &amp; Data</h4>
+                                <p>Data preprocessing, EDA, feature engineering, regression, classification, Scikit-learn, pandas, NumPy, and Power BI.</p>
+                            </div>
+                        </div>
+                        <div class="focus-card glass-card spotlight-card">
+                            <div class="focus-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div>
+                            <div>
+                                <h4>Software Engineering &amp; CS Core</h4>
+                                <p>Python, C++, SQL, Java, Django, React, Streamlit, MySQL, SQLite, OS, Computer Networks, DBMS, OOP, and DSA.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Full-width evenly aligned metric bar -->
+                <div class="about-stats reveal">
+                    <div class="stat-card glass-card spotlight-card">
+                        <span class="stat-count" data-count-target="4">4</span>
+                        <span class="stat-label">Featured AI &amp; ML Projects</span>
+                    </div>
+                    <div class="stat-card glass-card spotlight-card">
+                        <span class="stat-count" data-count-target="3">3</span>
+                        <span class="stat-label">Certifications (NPTEL &amp; Oracle)</span>
+                    </div>
+                    <div class="stat-card glass-card spotlight-card">
+                        <span class="stat-count" data-count-target="52" data-count-suffix="/52">52/52</span>
+                        <span class="stat-label">AgentSQL Tests Passed</span>
+                    </div>
+                    <div class="stat-card glass-card spotlight-card">
+                        <span class="stat-count" data-count-target="80.73" data-count-decimals="2" data-count-suffix="%">80.73%</span>
+                        <span class="stat-label">Predictor R&sup2; Score</span>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div class="cv-container reveal">
-                <div class="cv-card glass-card">
-                    <div class="cv-icon">
-                        <i class="fas fa-file-pdf"></i>
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="wrapper">
+                <div class="section-heading-left reveal">
+                    <span class="section-kicker">Capabilities</span>
+                    <h2 class="section-title-left">Technical Skills</h2>
+                </div>
+
+                <div class="skills-bento">
+                    <!-- Generative AI (Featured Wide Card) -->
+                    <article class="skill-category glass-card spotlight-card skill-category-featured reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></span>
+                            <div>
+                                <h3>Generative AI</h3>
+                                <p>Agentic workflows &amp; retrieval systems</p>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="skill-chip chip-accent"><i class="fas fa-magnifying-glass-chart" aria-hidden="true"></i> RAG</span>
+                            <span class="skill-chip chip-accent"><i class="fas fa-vector-square" aria-hidden="true"></i> Embeddings</span>
+                            <span class="skill-chip chip-accent"><i class="fas fa-compass" aria-hidden="true"></i> Semantic Search</span>
+                            <span class="skill-chip chip-accent"><i class="fas fa-link" aria-hidden="true"></i> LangChain</span>
+                            <span class="skill-chip chip-accent"><i class="fas fa-diagram-project" aria-hidden="true"></i> LangGraph</span>
+                            <span class="skill-chip chip-accent"><i class="fas fa-plug" aria-hidden="true"></i> MCP</span>
+                        </div>
+                    </article>
+
+                    <!-- Languages -->
+                    <article class="skill-category glass-card spotlight-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+                            <div>
+                                <h3>Languages</h3>
+                                <p>Core programming &amp; querying</p>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="skill-chip"><i class="fas fa-laptop-code" aria-hidden="true"></i> C++</span>
+                            <span class="skill-chip"><i class="fab fa-python" aria-hidden="true"></i> Python</span>
+                            <span class="skill-chip"><i class="fas fa-database" aria-hidden="true"></i> SQL</span>
+                            <span class="skill-chip"><i class="fab fa-java" aria-hidden="true"></i> Java</span>
+                        </div>
+                    </article>
+
+                    <!-- Machine Learning -->
+                    <article class="skill-category glass-card spotlight-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M12 5v13"/></svg></span>
+                            <div>
+                                <h3>Machine Learning</h3>
+                                <p>Modeling &amp; data workflows</p>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="skill-chip">Data Preprocessing</span>
+                            <span class="skill-chip">EDA</span>
+                            <span class="skill-chip">Feature Engineering</span>
+                            <span class="skill-chip">Regression</span>
+                            <span class="skill-chip">Classification</span>
+                        </div>
+                    </article>
+
+                    <!-- Libraries & Frameworks -->
+                    <article class="skill-category glass-card spotlight-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></span>
+                            <div>
+                                <h3>Libraries &amp; Frameworks</h3>
+                                <p>ML, web backends &amp; interfaces</p>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="skill-chip"><i class="fas fa-gears" aria-hidden="true"></i> Scikit-learn</span>
+                            <span class="skill-chip"><i class="fas fa-table" aria-hidden="true"></i> pandas</span>
+                            <span class="skill-chip"><i class="fas fa-calculator" aria-hidden="true"></i> NumPy</span>
+                            <span class="skill-chip"><i class="fas fa-cube" aria-hidden="true"></i> Django</span>
+                            <span class="skill-chip"><i class="fas fa-sliders" aria-hidden="true"></i> Streamlit</span>
+                            <span class="skill-chip"><i class="fab fa-react" aria-hidden="true"></i> React</span>
+                        </div>
+                    </article>
+
+                    <!-- Databases & Tools -->
+                    <article class="skill-category glass-card spotlight-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span>
+                            <div>
+                                <h3>Databases &amp; Tools</h3>
+                                <p>Storage, version control &amp; analytics</p>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="skill-chip"><i class="fas fa-database" aria-hidden="true"></i> MySQL</span>
+                            <span class="skill-chip"><i class="fas fa-hard-drive" aria-hidden="true"></i> SQLite</span>
+                            <span class="skill-chip"><i class="fab fa-git-alt" aria-hidden="true"></i> Git</span>
+                            <span class="skill-chip"><i class="fab fa-github" aria-hidden="true"></i> GitHub</span>
+                            <span class="skill-chip"><i class="fas fa-file-excel" aria-hidden="true"></i> Excel</span>
+                            <span class="skill-chip"><i class="fas fa-chart-column" aria-hidden="true"></i> Power BI</span>
+                        </div>
+                    </article>
+
+                    <!-- CS Fundamentals -->
+                    <article class="skill-category glass-card spotlight-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></span>
+                            <div>
+                                <h3>CS Fundamentals</h3>
+                                <p>Systems &amp; algorithmic foundations</p>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="skill-chip">Operating Systems</span>
+                            <span class="skill-chip">Computer Networks</span>
+                            <span class="skill-chip">DBMS</span>
+                            <span class="skill-chip">OOP</span>
+                            <span class="skill-chip">DSA</span>
+                        </div>
+                    </article>
+
+                    <!-- Soft Skills -->
+                    <article class="skill-category glass-card spotlight-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+                            <div>
+                                <h3>Soft Skills</h3>
+                                <p>Working style &amp; collaboration</p>
+                            </div>
+                        </div>
+                        <div class="skill-chips">
+                            <span class="skill-chip">Problem-Solving</span>
+                            <span class="skill-chip">Time Management</span>
+                            <span class="skill-chip">Adaptability</span>
+                            <span class="skill-chip">Team Collaboration</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="wrapper">
+                <div class="section-header-row reveal">
+                    <div class="section-heading-left no-margin">
+                        <span class="section-kicker">Selected Work</span>
+                        <h2 class="section-title-left">Projects</h2>
+                    </div>
+
+                    <div class="project-filters" role="tablist" aria-label="Filter projects by category">
+                        <button type="button" class="filter-btn active" data-filter="all" role="tab"
+                            aria-selected="true">All <span class="filter-count">4</span></button>
+                        <button type="button" class="filter-btn" data-filter="agents" role="tab"
+                            aria-selected="false">Multi-Agent AI <span class="filter-count">2</span></button>
+                        <button type="button" class="filter-btn" data-filter="rag" role="tab"
+                            aria-selected="false">RAG <span class="filter-count">1</span></button>
+                        <button type="button" class="filter-btn" data-filter="ml" role="tab"
+                            aria-selected="false">Machine Learning <span class="filter-count">1</span></button>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: TwiggyGenie (Zero text overlaid on image!) -->
+                    <article class="project-card glass-card spotlight-card reveal" data-category="agents"
+                        data-project-id="twiggygenie">
+                        <button type="button" class="project-img-btn open-project-modal" data-project="twiggygenie"
+                            aria-label="Preview TwiggyGenie project details">
+                            <img src="assets/twiggygenie.jpg"
+                                alt="TwiggyGenie AI-Powered Multi-Agent Food Ordering Assistant interface preview"
+                                loading="lazy">
+                        </button>
+                        <div class="project-info">
+                            <div class="project-meta-row">
+                                <div class="project-meta-left">
+                                    <span class="project-category-pill">Multi-Agent AI</span>
+                                    <span class="project-date">Nov 26 &ndash; Dec 26</span>
+                                </div>
+                                <span class="project-metric-pill">120+ Restaurants</span>
+                            </div>
+                            <div class="project-title-row">
+                                <h3>TwiggyGenie</h3>
+                                <span class="project-index" aria-hidden="true">01</span>
+                            </div>
+                            <p class="project-subtitle">AI-Powered Multi-Agent Food Ordering Assistant</p>
+
+                            <ul class="project-list">
+                                <li>Supports restaurant discovery, menu search, and personalized recommendations across <strong>120+ restaurants</strong> and <strong>3,000+ dishes</strong>.</li>
+                                <li>LangGraph-based multi-agent workflow with <strong>MCP tool integration</strong> automating discovery, cart, and order tasks (targeting <strong>30% faster</strong> request handling).</li>
+                                <li>Cart management, order previews, confirmation-based ordering, and budget controls (targeting <strong>40% improved</strong> ordering efficiency).</li>
+                            </ul>
+
+                            <div class="tech-stack" aria-label="Technologies used">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>LangGraph</span>
+                                <span>MCP</span>
+                                <span>Groq API</span>
+                                <span>SQLite</span>
+                                <span>SQLAlchemy</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <button type="button" class="project-detail-btn open-project-modal"
+                                    data-project="twiggygenie">
+                                    <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> View Details
+                                </button>
+                                <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer"
+                                    class="project-link" aria-label="TwiggyGenie on GitHub">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: AgentSQL -->
+                    <article class="project-card glass-card spotlight-card reveal" data-category="agents"
+                        data-project-id="agentsql">
+                        <button type="button" class="project-img-btn open-project-modal" data-project="agentsql"
+                            aria-label="Preview AgentSQL project details">
+                            <img src="assets/agentsql.jpg"
+                                alt="AgentSQL AI-Powered Text-to-SQL Data Agent interface preview" loading="lazy">
+                        </button>
+                        <div class="project-info">
+                            <div class="project-meta-row">
+                                <div class="project-meta-left">
+                                    <span class="project-category-pill">Multi-Agent AI</span>
+                                    <span class="project-date">Oct 26 &ndash; Nov 26</span>
+                                </div>
+                                <span class="project-metric-pill metric-emerald">52/52 Tests Passed</span>
+                            </div>
+                            <div class="project-title-row">
+                                <h3>AgentSQL</h3>
+                                <span class="project-index" aria-hidden="true">02</span>
+                            </div>
+                            <p class="project-subtitle">AI-Powered Text-to-SQL Data Agent</p>
+
+                            <ul class="project-list">
+                                <li>LangGraph multi-agent workflow converting natural language to SQL, correcting failed queries, and charting results via <strong>Chart.js</strong> (targeting <strong>40% faster</strong> retrieval).</li>
+                                <li><strong>3-layer SQL security</strong> using <strong>SQLGlot AST parsing</strong> to restrict SQL injection, unauthorized DDL/DML operations, and dangerous functions.</li>
+                                <li>Integrated <strong>5 data sources</strong> (CSV, Excel, SQLite, PostgreSQL, MySQL) achieving <strong>52/52 passing test cases</strong>.</li>
+                            </ul>
+
+                            <div class="tech-stack" aria-label="Technologies used">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>LangGraph</span>
+                                <span>Groq API</span>
+                                <span>SQLAlchemy</span>
+                                <span>SQLGlot</span>
+                                <span>Chart.js</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <button type="button" class="project-detail-btn open-project-modal"
+                                    data-project="agentsql">
+                                    <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> View Details
+                                </button>
+                                <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer"
+                                    class="project-link" aria-label="AgentSQL on GitHub">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: StudyRAG -->
+                    <article class="project-card glass-card spotlight-card reveal" data-category="rag"
+                        data-project-id="studyrag">
+                        <button type="button" class="project-img-btn open-project-modal" data-project="studyrag"
+                            aria-label="Preview StudyRAG project details">
+                            <img src="assets/studyrag.jpg"
+                                alt="StudyRAG Intelligent Document Research Assistant interface preview" loading="lazy">
+                        </button>
+                        <div class="project-info">
+                            <div class="project-meta-row">
+                                <div class="project-meta-left">
+                                    <span class="project-category-pill">RAG System</span>
+                                    <span class="project-date">Aug 26 &ndash; Sep 26</span>
+                                </div>
+                                <span class="project-metric-pill">0&ndash;100% Confidence</span>
+                            </div>
+                            <div class="project-title-row">
+                                <h3>StudyRAG</h3>
+                                <span class="project-index" aria-hidden="true">03</span>
+                            </div>
+                            <p class="project-subtitle">Intelligent Document Research Assistant</p>
+
+                            <ul class="project-list">
+                                <li>Architected a <strong>RAG</strong> pipeline to extract, chunk, and retrieve information from <strong>PDF and DOCX</strong> files (targeting <strong>50% less</strong> manual search effort).</li>
+                                <li>Interactive source citations with document text, page references, and direct PDF links (targeting <strong>95% citation traceability</strong>).</li>
+                                <li>Evidence-based confidence scoring (<strong>0&ndash;100%</strong>) to assess answer support and flag potentially unsupported responses.</li>
+                            </ul>
+
+                            <div class="tech-stack" aria-label="Technologies used">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>Groq API</span>
+                                <span>RAG</span>
+                                <span>PyPDF</span>
+                                <span>python-docx</span>
+                                <span>SQLite</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <button type="button" class="project-detail-btn open-project-modal"
+                                    data-project="studyrag">
+                                    <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> View Details
+                                </button>
+                                <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer"
+                                    class="project-link" aria-label="StudyRAG on GitHub">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Laptop Price Predictor -->
+                    <article class="project-card glass-card spotlight-card reveal" data-category="ml"
+                        data-project-id="laptop">
+                        <button type="button" class="project-img-btn open-project-modal" data-project="laptop"
+                            aria-label="Preview Laptop Price Predictor project details">
+                            <img src="assets/laptop_v2.jpg"
+                                alt="Laptop Price Predictor Streamlit and Scikit-learn web app preview" loading="lazy">
+                        </button>
+                        <div class="project-info">
+                            <div class="project-meta-row">
+                                <div class="project-meta-left">
+                                    <span class="project-category-pill">Machine Learning</span>
+                                    <span class="project-date">Mar 25 &ndash; Apr 25</span>
+                                </div>
+                                <span class="project-metric-pill metric-emerald">R&sup2;: 80.73%</span>
+                            </div>
+                            <div class="project-title-row">
+                                <h3>Laptop Price Predictor</h3>
+                                <span class="project-index" aria-hidden="true">04</span>
+                            </div>
+                            <p class="project-subtitle">ML Regression Web Application</p>
+
+                            <ul class="project-list">
+                                <li>Built a <strong>Streamlit</strong> web app estimating laptop prices from RAM, processor, storage, brand, and hardware specifications.</li>
+                                <li>Optimized preprocessing via <strong>PPI calculation</strong>, categorical encoding, and feature engineering for reliable model inputs.</li>
+                                <li>Deployed a <strong>Scikit-learn</strong> model achieving an <strong>R&sup2; score of 80.73%</strong>.</li>
+                            </ul>
+
+                            <div class="tech-stack" aria-label="Technologies used">
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>NumPy</span>
+                                <span>Scikit-learn</span>
+                                <span>Streamlit</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <button type="button" class="project-detail-btn open-project-modal"
+                                    data-project="laptop">
+                                    <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> View Details
+                                </button>
+                                <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer"
+                                    class="project-link" aria-label="Laptop Price Predictor on GitHub">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Training Section -->
+        <section id="training" class="training-section section-padding">
+            <div class="wrapper">
+                <div class="section-heading-left reveal">
+                    <span class="section-kicker">Structured Learning</span>
+                    <h2 class="section-title-left">Training</h2>
+                </div>
+
+                <div class="training-card glass-card spotlight-card reveal">
+                    <div class="training-icon" aria-hidden="true">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="4" rx="1"/><rect x="2" y="17" width="6" height="4" rx="1"/><rect x="16" y="17" width="6" height="4" rx="1"/><path d="M12 7v5M5 17v-3a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3"/></svg>
+                    </div>
+                    <div class="training-body">
+                        <div class="training-header">
+                            <div>
+                                <h3>Fundamentals of Data Structures</h3>
+                                <span class="training-tag">Intensive Training</span>
+                            </div>
+                            <span class="edu-date-pill">Jun 25 &ndash; Jul 25</span>
+                        </div>
+                        <ul class="project-list">
+                            <li>Completed intensive Data Structures training covering <strong>arrays, linked lists, stacks, queues, and trees</strong>.</li>
+                            <li>Improved algorithmic thinking and problem-solving skills through practical implementation and coding exercises.</li>
+                        </ul>
+                        <div class="training-topics">
+                            <span>Arrays</span>
+                            <span>Linked Lists</span>
+                            <span>Stacks</span>
+                            <span>Queues</span>
+                            <span>Trees</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section section-padding">
+            <div class="wrapper">
+                <div class="section-heading-left reveal">
+                    <span class="section-kicker">Credentials</span>
+                    <h2 class="section-title-left">Certificates</h2>
+                </div>
+
+                <div class="certifications-grid">
+                    <!-- Cert 1: NPTEL Cloud Computing (object-fit: contain prevents cropping!) -->
+                    <article class="cert-card glass-card spotlight-card reveal">
+                        <button type="button" class="cert-img-wrapper cert-img-light view-cert-btn"
+                            data-cert="assets/NPTEL Cloud Computing_page-0001.jpg"
+                            data-cert-title="Cloud Computing — NPTEL (Nov 25)"
+                            aria-label="Open NPTEL Cloud Computing certificate preview">
+                            <img src="assets/NPTEL Cloud Computing_page-0001.jpg"
+                                alt="NPTEL Cloud Computing Elite Certificate" class="cert-img-contain" loading="lazy">
+                        </button>
+                        <div class="cert-info">
+                            <div class="cert-meta-row">
+                                <span class="cert-date">Nov 25</span>
+                                <span class="cert-issuer-pill">NPTEL</span>
+                            </div>
+                            <h3>Cloud Computing</h3>
+                            <p class="cert-note">Elite &bull; Consolidated Score: 69% &bull; IIT Kharagpur (Jul&ndash;Oct 2025)</p>
+                            <button type="button" data-cert="assets/NPTEL Cloud Computing_page-0001.jpg"
+                                data-cert-title="Cloud Computing — NPTEL (Nov 25)"
+                                class="cert-action-link view-cert-btn">
+                                <i class="fas fa-expand" aria-hidden="true"></i> View Full Certificate
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Cert 2: Oracle Data Platform Certified Associate -->
+                    <article class="cert-card glass-card spotlight-card reveal">
+                        <div class="cert-visual-banner cert-banner-oracle" aria-hidden="true">
+                            <div class="cert-banner-inner">
+                                <span class="oracle-wordmark">ORACLE</span>
+                                <svg class="cert-banner-icon" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+                                <span class="cert-banner-sub">Certified Associate</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-meta-row">
+                                <span class="cert-date">Aug 25</span>
+                                <span class="cert-issuer-pill issuer-oracle">Oracle</span>
+                            </div>
+                            <h3>Oracle Data Platform Certified Associate</h3>
+                            <p class="cert-note">Issued by Oracle &bull; Listed on latest CV</p>
+                            <span class="cert-status-label">
+                                <i class="fas fa-circle-check" aria-hidden="true"></i> Verified on Latest CV
+                            </span>
+                        </div>
+                    </article>
+
+                    <!-- Cert 3: Oracle AI Foundations Associate (2025) -->
+                    <article class="cert-card glass-card spotlight-card reveal">
+                        <div class="cert-visual-banner cert-banner-ai" aria-hidden="true">
+                            <div class="cert-banner-inner">
+                                <span class="oracle-wordmark">ORACLE</span>
+                                <svg class="cert-banner-icon" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+                                <span class="cert-banner-sub">AI Foundations Associate</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-meta-row">
+                                <span class="cert-date">Sep 24</span>
+                                <span class="cert-issuer-pill issuer-oracle">Oracle</span>
+                            </div>
+                            <h3>Oracle AI Foundations Associate (2025)</h3>
+                            <p class="cert-note">Issued by Oracle &bull; Listed on latest CV</p>
+                            <span class="cert-status-label">
+                                <i class="fas fa-circle-check" aria-hidden="true"></i> Verified on Latest CV
+                            </span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding">
+            <div class="wrapper">
+                <div class="section-heading-left reveal">
+                    <span class="section-kicker">Academic Background</span>
+                    <h2 class="section-title-left">Education</h2>
+                </div>
+
+                <div class="education-timeline">
+                    <!-- Item 1 -->
+                    <article class="edu-timeline-item reveal">
+                        <div class="edu-timeline-icon" aria-hidden="true">
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>
+                        </div>
+                        <div class="edu-timeline-content glass-card spotlight-card">
+                            <div class="edu-header">
+                                <div>
+                                    <h3>Lovely Professional University</h3>
+                                    <p class="edu-degree">Bachelor of Technology &mdash; Computer Science and Engineering</p>
+                                </div>
+                                <span class="edu-date-pill">Aug 23 &ndash; Present</span>
+                            </div>
+                            <div class="edu-footer-meta">
+                                <span class="edu-location"><i class="fas fa-location-dot" aria-hidden="true"></i> Phagwara, Punjab</span>
+                                <span class="edu-score-pill">CGPA: 7.51</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Item 2 -->
+                    <article class="edu-timeline-item reveal">
+                        <div class="edu-timeline-icon" aria-hidden="true">
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10 8-6 8 6"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/></svg>
+                        </div>
+                        <div class="edu-timeline-content glass-card spotlight-card">
+                            <div class="edu-header">
+                                <div>
+                                    <h3>DAV PG College</h3>
+                                    <p class="edu-degree">Intermediate</p>
+                                </div>
+                                <span class="edu-date-pill">Jun 22 &ndash; Mar 23</span>
+                            </div>
+                            <div class="edu-footer-meta">
+                                <span class="edu-location"><i class="fas fa-location-dot" aria-hidden="true"></i> Siwan, Bihar</span>
+                                <span class="edu-score-pill">Percentage: 78%</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Item 3 -->
+                    <article class="edu-timeline-item reveal">
+                        <div class="edu-timeline-icon" aria-hidden="true">
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                        </div>
+                        <div class="edu-timeline-content glass-card spotlight-card">
+                            <div class="edu-header">
+                                <div>
+                                    <h3>Don Bosco High School</h3>
+                                    <p class="edu-degree">Matriculation</p>
+                                </div>
+                                <span class="edu-date-pill">Apr 20 &ndash; Mar 21</span>
+                            </div>
+                            <div class="edu-footer-meta">
+                                <span class="edu-location"><i class="fas fa-location-dot" aria-hidden="true"></i> Siwan, Bihar</span>
+                                <span class="edu-score-pill">Percentage: 84%</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CV Highlight Section -->
+        <section id="cv" class="cv-section section-padding">
+            <div class="wrapper">
+                <div class="cv-card glass-card spotlight-card reveal">
+                    <div class="cv-icon" aria-hidden="true">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
                     </div>
                     <div class="cv-text-content">
-                        <h3>My Professional Summary</h3>
-                        <p>I have packaged my professional journey, skills, and academic achievements into a concise
-                            document. Download my CV to learn more about how I can contribute to your project or team.
+                        <span class="section-kicker">Resume</span>
+                        <h3>Curriculum Vitae</h3>
+                        <p>
+                            Review a clean, print-ready copy of my latest CV aligned strictly with this portfolio &mdash;
+                            covering skills, projects, Data Structures training, certifications, and academic details.
                         </p>
                     </div>
                     <div class="cv-action">
-                        <a href="assets/KamranFinalCV(New).pdf" target="_blank" class="btn btn-primary">
-                            <i class="fas fa-download"></i> Download CV
+                        <a href="cv.html" class="btn btn-primary">
+                            <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Open CV
+                        </a>
+                        <a href="cv.html?print=1" class="btn btn-secondary">
+                            <i class="fas fa-print" aria-hidden="true"></i> Print / Save PDF
                         </a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills-section section-padding">
-        <div class="wrapper">
-            <div class="section-heading-left reveal">
-                <h2 class="section-title-left">Skills</h2>
-            </div>
-        </div>
-
-        <div class="skills-wrapper wrapper reveal">
-
-            <!-- Group 1: Languages -->
-            <div class="skill-group reveal">
-                <h3 class="skill-group-title"><i class="fas fa-terminal"></i> Languages</h3>
-                <div class="skills-grid">
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #3178c6; --skill-bg: rgba(49, 120, 198, 0.1); --skill-glow: #3178c6; --skill-border: rgba(49, 120, 198, 0.3);">
-                        <div class="skill-info">
-                            <i class="fas fa-code"></i>
-                            <span>C++</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #ed8b00; --skill-bg: rgba(237, 139, 0, 0.1); --skill-glow: #ed8b00; --skill-border: rgba(237, 139, 0, 0.3);">
-                        <div class="skill-info">
-                            <i class="fab fa-java"></i>
-                            <span>Java</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #6366f1; --skill-bg: rgba(99, 102, 241, 0.1); --skill-glow: #6366f1; --skill-border: rgba(99, 102, 241, 0.3);">
-                        <div class="skill-info">
-                            <i class="fas fa-c"></i>
-                            <span>C</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #3776ab; --skill-bg: rgba(55, 118, 171, 0.1); --skill-glow: #3776ab; --skill-border: rgba(55, 118, 171, 0.3);">
-                        <div class="skill-info">
-                            <i class="fab fa-python"></i>
-                            <span>Python</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #f7df1e; --skill-bg: rgba(247, 223, 30, 0.1); --skill-glow: #f7df1e; --skill-border: rgba(247, 223, 30, 0.3);">
-                        <div class="skill-info">
-                            <i class="fab fa-js"></i>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #e34f26; --skill-bg: rgba(227, 79, 38, 0.1); --skill-glow: #e34f26; --skill-border: rgba(227, 79, 38, 0.3);">
-                        <div class="skill-info">
-                            <i class="fab fa-html5"></i>
-                            <span>HTML/CSS</span>
-                        </div>
-                    </div>
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="wrapper">
+                <div class="section-heading-left reveal">
+                    <span class="section-kicker">Get In Touch</span>
+                    <h2 class="section-title-left">Contact</h2>
                 </div>
-            </div>
 
-            <!-- Group 2: Frameworks & Libraries -->
-            <div class="skill-group reveal">
-                <h3 class="skill-group-title"><i class="fas fa-cubes"></i> Frameworks & Libraries</h3>
-                <div class="skills-grid">
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #38bdf8; --skill-bg: rgba(56, 189, 248, 0.1); --skill-glow: #38bdf8; --skill-border: rgba(56, 189, 248, 0.3);">
-                        <div class="skill-info">
-                            <i class="fab fa-css3-alt"></i>
-                            <span>Tailwind CSS</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #61dffb; --skill-bg: rgba(97, 219, 251, 0.1); --skill-glow: #61dffb; --skill-border: rgba(97, 219, 251, 0.3);">
-                        <div class="skill-info">
-                            <i class="fab fa-react"></i>
-                            <span>React</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #092e20; --skill-bg: rgba(9, 46, 32, 0.1); --skill-glow: #092e20; --skill-border: rgba(9, 46, 32, 0.3);">
-                        <div class="skill-info">
-                            <i class="fas fa-cube"></i>
-                            <span>Django</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #150458; --skill-bg: rgba(21, 4, 88, 0.1); --skill-glow: #150458; --skill-border: rgba(21, 4, 88, 0.3);">
-                        <div class="skill-info">
-                            <i class="fas fa-table"></i>
-                            <span>Pandas</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #4dabcf; --skill-bg: rgba(77, 171, 207, 0.1); --skill-glow: #4dabcf; --skill-border: rgba(77, 171, 207, 0.3);">
-                        <div class="skill-info">
-                            <i class="fas fa-calculator"></i>
-                            <span>NumPy</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #f7931e; --skill-bg: rgba(247, 147, 30, 0.1); --skill-glow: #f7931e; --skill-border: rgba(247, 147, 30, 0.3);">
-                        <div class="skill-info">
-                            <i class="fas fa-brain"></i>
-                            <span>Scikit-learn</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #11557c; --skill-bg: rgba(17, 85, 124, 0.1); --skill-glow: #11557c; --skill-border: rgba(17, 85, 124, 0.3);">
-                        <div class="skill-info">
-                            <i class="fas fa-chart-line"></i>
-                            <span>Matplotlib</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+                <div class="contact-container reveal">
+                    <div class="contact-info glass-card spotlight-card">
+                        <h3>Let&rsquo;s Connect</h3>
+                        <p>Open to internships, software engineering roles, and AI/ML project collaborations. Reach out directly via email, phone, or the form.</p>
 
-            <!-- Group 3: Tools & Database -->
-            <div class="skill-group reveal">
-                <h3 class="skill-group-title"><i class="fas fa-tools"></i> Tools & Database</h3>
-                <div class="skills-grid">
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #4479a1; --skill-bg: rgba(68, 121, 161, 0.1); --skill-glow: #4479a1; --skill-border: rgba(68, 121, 161, 0.3);">
-                        <div class="skill-info">
-                            <i class="fas fa-database"></i>
-                            <span>MySQL</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #217346; --skill-bg: rgba(33, 115, 70, 0.1); --skill-glow: #217346; --skill-border: rgba(33, 115, 70, 0.3);">
-                        <div class="skill-info">
-                            <i class="fas fa-file-excel"></i>
-                            <span>Excel</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #f2c811; --skill-bg: rgba(242, 200, 17, 0.1); --skill-glow: #f2c811; --skill-border: rgba(242, 200, 17, 0.3);">
-                        <div class="skill-info">
-                            <i class="fas fa-chart-bar"></i>
-                            <span>Power BI</span>
-                        </div>
-                    </div>
-                    <div class="skill-card glass-card"
-                        style="--skill-color: #f05032; --skill-bg: rgba(240, 80, 50, 0.1); --skill-glow: #f05032; --skill-border: rgba(240, 80, 50, 0.3);">
-                        <div class="skill-info">
-                            <i class="fab fa-github"></i>
-                            <span>Git/GitHub</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Subsection: Coding Profiles -->
-            <div class="skill-group reveal" style="margin-top: 4rem;">
-                <h3 class="skill-group-title"><i class="fas fa-laptop-code"></i> Coding Profiles</h3>
-                <div class="profiles-grid">
-                    <!-- LeetCode Card -->
-                    <div class="profile-card glass-card reveal"
-                        style="--profile-color: #FFA116; --profile-bg: rgba(255, 161, 22, 0.15); --profile-glow: #FFA116; --profile-border: rgba(255, 161, 22, 0.3);">
-                        <div class="profile-header">
-                            <div class="platform-icon">
-                                <i class="fas fa-code"></i>
+                        <div class="info-item">
+                            <div class="icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+                            <div class="info-body">
+                                <h4>Email</h4>
+                                <a href="mailto:mdkamran7506@gmail.com">mdkamran7506@gmail.com</a>
                             </div>
-                            <div class="profile-info">
-                                <h3>LeetCode</h3>
-                                <span class="username">@kamran17a</span>
+                            <button type="button" class="copy-btn" data-copy="mdkamran7506@gmail.com"
+                                aria-label="Copy email address" title="Copy email">
+                                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                            </button>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                            <div class="info-body">
+                                <h4>Mobile</h4>
+                                <a href="tel:+918709054237">+91-8709054237</a>
+                            </div>
+                            <button type="button" class="copy-btn" data-copy="+91-8709054237"
+                                aria-label="Copy phone number" title="Copy phone">
+                                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                            </button>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                            <div class="info-body">
+                                <h4>Location</h4>
+                                <span>Phagwara, Punjab, India</span>
                             </div>
                         </div>
-                        <p class="profile-desc">Solved 100+ problems, focusing on algorithmic efficiency and data
-                            structure optimization.</p>
-                        <div class="profile-tags">
-                            <span>DSA</span>
-                            <span>C++</span>
-                            <span>Problem Solving</span>
+
+                        <div class="contact-social-row">
+                            <a href="https://www.linkedin.com/in/kamran-ansari01/" target="_blank"
+                                rel="noopener noreferrer" class="contact-social-pill">
+                                <i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+                            </a>
+                            <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer"
+                                class="contact-social-pill">
+                                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                            </a>
                         </div>
-                        <a href="https://leetcode.com/u/kamran17a/" target="_blank" class="profile-btn">
-                            View Profile <i class="fas fa-external-link-alt"></i>
-                        </a>
                     </div>
 
-                    <!-- GeeksforGeeks Card -->
-                    <div class="profile-card glass-card reveal"
-                        style="--profile-color: #2F8D46; --profile-bg: rgba(47, 141, 70, 0.15); --profile-glow: #2F8D46; --profile-border: rgba(47, 141, 70, 0.3);">
-                        <div class="profile-header">
-                            <div class="platform-icon">
-                                <i class="fas fa-terminal"></i>
-                            </div>
-                            <div class="profile-info">
-                                <h3>GeeksforGeeks</h3>
-                                <span class="username">@kamran17</span>
-                            </div>
-                        </div>
-                        <p class="profile-desc">Active contributor and learner with focus on core CS fundamentals and
-                            competitive programming.</p>
-                        <div class="profile-tags">
-                            <span>Data Structures</span>
-                            <span>Algorithms</span>
-                        </div>
-                        <a href="https://www.geeksforgeeks.org/profile/kamran17" target="_blank" class="profile-btn">
-                            View Profile <i class="fas fa-external-link-alt"></i>
-                        </a>
-                    </div>
+                    <form action="https://formsubmit.co/mdkamran7506@gmail.com" method="POST"
+                        class="contact-form glass-card spotlight-card" id="contactForm" novalidate>
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
 
-                    <!-- HackerRank Card -->
-                    <div class="profile-card glass-card reveal"
-                        style="--profile-color: #2EC866; --profile-bg: rgba(46, 200, 102, 0.15); --profile-glow: #2EC866; --profile-border: rgba(46, 200, 102, 0.3);">
-                        <div class="profile-header">
-                            <div class="platform-icon">
-                                <i class="fab fa-hackerrank"></i>
+                        <div class="form-row-two">
+                            <div class="input-group">
+                                <label for="contactName">Your Name</label>
+                                <input id="contactName" type="text" name="name" placeholder="Enter your name"
+                                    autocomplete="name" required>
                             </div>
-                            <div class="profile-info">
-                                <h3>HackerRank</h3>
-                                <span class="username">@kamran17a</span>
+                            <div class="input-group">
+                                <label for="contactEmail">Your Email</label>
+                                <input id="contactEmail" type="email" name="email" placeholder="you@example.com"
+                                    autocomplete="email" required>
                             </div>
                         </div>
-                        <p class="profile-desc">Silver Medalist in Python and Gold in Problem Solving, consistently
-                            tackling new challenges.</p>
-                        <div class="profile-tags">
-                            <span>Python</span>
-                            <span>Problem Solving</span>
+                        <div class="input-group">
+                            <label for="contactSubject">Subject</label>
+                            <input id="contactSubject" type="text" name="_subject" placeholder="Opportunity, collaboration, or inquiry"
+                                required>
                         </div>
-                        <a href="https://www.hackerrank.com/profile/kamran17a" target="_blank" class="profile-btn">
-                            View Profile <i class="fas fa-external-link-alt"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects-section section-padding">
-        <div class="wrapper">
-            <div class="section-heading-left reveal">
-                <h2 class="section-title-left">Projects</h2>
-            </div>
-        </div>
-
-        <div class="projects-grid wrapper">
-            <!-- Project 1 -->
-            <div class="project-card glass-card reveal">
-                <div class="project-img">
-                    <img src="assets/examguard.png" alt="ExamGuard AI"
-                        style="width: 100%; height: 100%; object-fit: cover;">
-                </div>
-                <div class="project-info">
-                    <div class="project-date">Mar 2026 - Present</div>
-                    <h3>ExamGuard AI</h3>
-                    
-                    <div class="project-details">
-                        <ul class="project-list">
-                            <li>Automates proctoring for online exams using AI to ensure academic integrity.</li>
-                            <li>Implemented end-to-end proctoring logic with real-time face and noise detection.</li>
-                            <li>Achieved high anomaly detection accuracy and streamlined administrative workflows.</li>
-                            <li>Technologies: Next.js, FastAPI, Python, WebSockets, AI Proctoring.</li>
-                        </ul>
-                    </div>
-
-                    <a href="https://github.com/Kamran0018" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i> View Repository
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="project-card glass-card reveal">
-                <div class="project-img">
-                    <img src="assets/restaurant.png" alt="Restaurant Management App"
-                        style="width: 100%; height: 100%; object-fit: cover;">
-                </div>
-                <div class="project-info">
-                    <div class="project-date">Oct 2024 - Nov 2024</div>
-                    <h3>Restaurant Management App</h3>
-                    
-                    <div class="project-details">
-                        <ul class="project-list">
-                            <li>Digitalizes restaurant operations with dynamic menus and order management.</li>
-                            <li>Built a robust backend with secure authentication and database integration.</li>
-                            <li>Enhanced order processing speed and improved overall user experience.</li>
-                            <li>Technologies: Django, MySQL, Tailwind CSS, JavaScript.</li>
-                        </ul>
-                    </div>
-
-                    <a href="https://github.com/Kamran0018" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i> View Repository
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card glass-card reveal">
-                <div class="project-img">
-                    <img src="assets/laptop.png" alt="Laptop Price Predictor"
-                        style="width: 100%; height: 100%; object-fit: cover;">
-                </div>
-                <div class="project-info">
-                    <div class="project-date">Mar 2025 - Apr 2025</div>
-                    <h3>Laptop Price Predictor</h3>
-                    
-                    <div class="project-details">
-                        <ul class="project-list">
-                            <li>Provides laptop price estimates based on market data to assist buyers.</li>
-                            <li>Developed optimized machine learning regression models for real-time analysis.</li>
-                            <li>Successfully deployed an interactive web interface for user predictions.</li>
-                            <li>Technologies: Python, Scikit-learn, Pandas, Streamlit.</li>
-                        </ul>
-                    </div>
-
-                    <a href="https://github.com/Kamran0018" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i> View Repository
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 4 -->
-            <div class="project-card glass-card reveal">
-                <div class="project-img">
-                    <img src="assets/student_record.png" alt="Student Record System"
-                        style="width: 100%; height: 100%; object-fit: cover;">
-                </div>
-                <div class="project-info">
-                    <div class="project-date">May 2025 - Jun 2025</div>
-                    <h3>Student Record System</h3>
-                    
-                    <div class="project-details">
-                        <ul class="project-list">
-                            <li>Manages student and library records with a secure desktop application.</li>
-                            <li>Designed an interactive GUI and robust file handling logic for record storage.</li>
-                            <li>Improved administrative efficiency and ensured secure data retrieval.</li>
-                            <li>Technologies: Java, Swing, OOP, File Handling.</li>
-                        </ul>
-                    </div>
-
-                    <a href="https://github.com/Kamran0018" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i> View Repository
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 5 -->
-            <div class="project-card glass-card reveal">
-                <div class="project-img">
-                    <img src="assets/hr_dashboard.png" alt="HR Analytics Dashboard"
-                        style="width: 100%; height: 100%; object-fit: cover;">
-                </div>
-                <div class="project-info">
-                    <div class="project-date">Jul 2025 - Aug 2025</div>
-                    <h3>HR Performance & Retention Dashboard</h3>
-                    
-                    <div class="project-details">
-                        <ul class="project-list">
-                            <li>Analyzes workforce trends to provide actionable HR performance insights.</li>
-                            <li>Developed interactive data visualizations to track attrition and distribution.</li>
-                            <li>Identified key retention factors to assist in data-driven workforce planning.</li>
-                            <li>Technologies: Power BI, Data Visualization, HR Analytics.</li>
-                        </ul>
-                    </div>
-
-                    <a href="https://github.com/Kamran0018" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i> View Repository
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project 6 -->
-            <div class="project-card glass-card reveal">
-                <div class="project-img">
-                    <img src="assets/cpu_scheduling.png" alt="CPU Scheduling Simulator"
-                        style="width: 100%; height: 100%; object-fit: cover;">
-                </div>
-                <div class="project-info">
-                    <div class="project-date">Oct 2024 - Nov 2024</div>
-                    <h3>CPU Scheduling Algorithms Simulator</h3>
-                    
-                    <div class="project-details">
-                        <ul class="project-list">
-                            <li>Visualizes CPU scheduling logic to aid educational understanding of OS principles.</li>
-                            <li>Created an interactive tool for comparing various algorithmic performances.</li>
-                            <li>Delivered clear graphical Gantt charts and performance metric representations.</li>
-                            <li>Technologies: HTML, CSS, JS, Bootstrap, Chart.js.</li>
-                        </ul>
-                    </div>
-
-                    <a href="https://github.com/Kamran0018" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i> View Repository
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Certifications Section -->
-    <section id="certifications" class="certifications-section section-padding">
-        <div class="wrapper">
-            <div class="section-heading-left reveal">
-                <h2 class="section-title-left">Certifications</h2>
-            </div>
-        </div>
-
-        <div class="certifications-grid wrapper">
-            <!-- Cert 1 -->
-            <div class="cert-card glass-card reveal">
-                <div class="cert-img-wrapper">
-                    <img src="assets/NPTEL Cloud Computing_page-0001.jpg" alt="Cloud Computing" class="cert-img">
-                </div>
-                <div class="cert-info">
-                    <div class="cert-date">Nov '25</div>
-                    <h3>Cloud Computing</h3>
-                    <h5 class="cert-issuer">NPTEL</h5>
-                    <a href="javascript:void(0)" data-cert="assets/NPTEL Cloud Computing_page-0001.jpg"
-                        class="cert-action-link view-cert-btn"><i class="fas fa-eye"></i> View Certificate</a>
-                </div>
-            </div>
-
-            <!-- Cert 2 -->
-            <div class="cert-card glass-card reveal">
-                <div class="cert-img-wrapper">
-                    <img src="assets/Master Generative AI & Generative AI Tools_page-0001.jpg"
-                        alt="Master Generative AI & Tools" class="cert-img">
-                </div>
-                <div class="cert-info">
-                    <div class="cert-date">Aug '25</div>
-                    <h3>Master Generative AI & Tools</h3>
-                    <h5 class="cert-issuer">Infosys</h5>
-                    <a href="javascript:void(0)"
-                        data-cert="assets/Master Generative AI & Generative AI Tools_page-0001.jpg"
-                        class="cert-action-link view-cert-btn"><i class="fas fa-eye"></i> View Certificate</a>
-                </div>
-            </div>
-
-            <!-- Cert 3 -->
-            <div class="cert-card glass-card reveal">
-                <div class="cert-img-wrapper">
-                    <img src="assets/Bits & Bytes by Google_page-0001.jpg" alt="Bits & Bytes / Networking"
-                        class="cert-img">
-                </div>
-                <div class="cert-info">
-                    <div class="cert-date">Sep '24</div>
-                    <h3>Bits & Bytes / Networking</h3>
-                    <h5 class="cert-issuer">Google & Coursera</h5>
-                    <a href="javascript:void(0)" data-cert="assets/Bits & Bytes by Google_page-0001.jpg"
-                        class="cert-action-link view-cert-btn"><i class="fas fa-eye"></i> View Certificate</a>
-                </div>
-            </div>
-
-            <!-- Cert 4 -->
-            <div class="cert-card glass-card reveal">
-                <div class="cert-img-wrapper">
-                    <img src="assets/Build Generative AI Apps and Solutions with No-Code Tools_page-0001.jpg"
-                        alt="Build Generative AI Apps and Solutions" class="cert-img">
-                </div>
-                <div class="cert-info">
-                    <div class="cert-date">Recent</div>
-                    <h3>Build Generative AI Apps</h3>
-                    <h5 class="cert-issuer">Certification</h5>
-                    <a href="javascript:void(0)"
-                        data-cert="assets/Build Generative AI Apps and Solutions with No-Code Tools_page-0001.jpg"
-                        class="cert-action-link view-cert-btn"><i class="fas fa-eye"></i> View Certificate</a>
-                </div>
-            </div>
-
-            <!-- Cert 5: Hardware & OS -->
-            <div class="cert-card glass-card reveal">
-                <div class="cert-img-wrapper">
-                    <img src="assets/Introduction to Hardware and Operating Systems_page-0001.jpg"
-                        alt="Introduction to Hardware and Operating Systems" class="cert-img">
-                </div>
-                <div class="cert-info">
-                    <div class="cert-date">Oct '24</div>
-                    <h3>Hardware & OS</h3>
-                    <h5 class="cert-issuer">Google & Coursera</h5>
-                    <a href="javascript:void(0)"
-                        data-cert="assets/Introduction to Hardware and Operating Systems_page-0001.jpg"
-                        class="cert-action-link view-cert-btn"><i class="fas fa-eye"></i> View Certificate</a>
-                </div>
-            </div>
-
-            <!-- Cert 6: Software Development -->
-            <div class="cert-card glass-card reveal">
-                <div class="cert-img-wrapper">
-                    <img src="assets/Software_development.jpg" alt="Software Development" class="cert-img">
-                </div>
-                <div class="cert-info">
-                    <div class="cert-date">Oct '24</div>
-                    <h3>Software Development</h3>
-                    <h5 class="cert-issuer">Certification</h5>
-                    <a href="javascript:void(0)" data-cert="assets/Software_development.jpg"
-                        class="cert-action-link view-cert-btn"><i class="fas fa-eye"></i> View Certificate</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Achievements Section -->
-    <section id="achievements" class="achievements-section section-padding">
-        <div class="wrapper">
-            <div class="section-heading-left reveal">
-                <h2 class="section-title-left">Achievements</h2>
-            </div>
-        </div>
-
-        <div class="achievements-container wrapper">
-            <div class="achievements-grid reveal">
-                <div class="achievement-card glass-card">
-                    <div class="icon-box"><i class="fas fa-code"></i></div>
-                    <div class="achievement-info">
-                        <h3>LeetCode Wizard</h3>
-                        <p>Solved 100+ DSA problems, strengthening algorithmic skills and time/space complexity
-                            optimization.</p>
-                    </div>
-                </div>
-
-                <div class="achievement-card glass-card">
-                    <div class="icon-box"><i class="fab fa-free-code-camp"></i></div>
-                    <div class="achievement-info">
-                        <h3>freeCodeCamp Certified</h3>
-                        <p>Achieved the Responsive Web Design certification, completing 1300+ practice challenges
-                            enhancing front-end proficiency.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education" class="education-section section-padding">
-        <div class="wrapper">
-            <div class="section-heading-left reveal">
-                <h2 class="section-title-left">Education</h2>
-            </div>
-
-            <div class="education-timeline">
-                <!-- Item 1 -->
-                <div class="edu-timeline-item reveal">
-                    <div class="edu-timeline-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="edu-timeline-content glass-card">
-                        <div class="edu-header">
-                            <h3>B.Tech — Computer Science & Engineering</h3>
-                            <span class="edu-date-pill">2023 – Present</span>
+                        <div class="input-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" name="message" rows="5" placeholder="Write your message here..."
+                                required></textarea>
                         </div>
-                        <p class="edu-institute">Lovely Professional University, Phagwara</p>
-                        <p class="edu-score">CGPA: 7.32</p>
-                    </div>
-                </div>
-
-                <!-- Item 2 -->
-                <div class="edu-timeline-item reveal">
-                    <div class="edu-timeline-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="edu-timeline-content glass-card">
-                        <div class="edu-header">
-                            <h3>Intermediate (12th)</h3>
-                            <span class="edu-date-pill">2022 – 2023</span>
+                        <div class="form-submit-row">
+                            <button type="submit" class="btn btn-primary" id="contactSubmitBtn">
+                                Send Message <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            </button>
+                            <span class="form-status" id="formStatus" role="status" aria-live="polite"></span>
                         </div>
-                        <p class="edu-institute">DAV PG College, Siwan</p>
-                        <p class="edu-score">Percentage: 78%</p>
-                    </div>
-                </div>
-
-                <!-- Item 3 -->
-                <div class="edu-timeline-item reveal">
-                    <div class="edu-timeline-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="edu-timeline-content glass-card">
-                        <div class="edu-header">
-                            <h3>Matriculation (10th)</h3>
-                            <span class="edu-date-pill">2020 – 2021</span>
-                        </div>
-                        <p class="edu-institute">Don Bosco High School, Siwan</p>
-                        <p class="edu-score">Percentage: 84.6%</p>
-                    </div>
+                    </form>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section section-padding">
-        <div class="wrapper">
-            <div class="section-heading-left reveal">
-                <h2 class="section-title-left">Contact</h2>
-            </div>
-        </div>
-
-        <div class="contact-container wrapper reveal">
-            <div class="contact-info glass-card">
-                <h3>Contact Information</h3>
-                <p>Feel free to reach out to me for any questions or opportunities!</p>
-
-                <div class="info-item">
-                    <div class="icon"><i class="fas fa-envelope"></i></div>
-                    <div>
-                        <h4>Email</h4>
-                        <a href="mailto:mdkamran7506@gmail.com">mdkamran7506@gmail.com</a>
-                    </div>
-                </div>
-
-                <div class="info-item">
-                    <div class="icon"><i class="fas fa-phone"></i></div>
-                    <div>
-                        <h4>Mobile</h4>
-                        <a href="tel:+918709054237">+91-8709054237</a>
-                    </div>
-                </div>
-
-                <div class="info-item">
-                    <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
-                    <div>
-                        <h4>Location</h4>
-                        <span>Siwan, Bihar, India</span>
-                    </div>
-                </div>
-            </div>
-
-            <form action="https://formsubmit.co/mdkamran7506@gmail.com" method="POST" class="contact-form glass-card"
-                id="contactForm">
-                <!-- Disable Captcha for seamless AJAX integration -->
-                <input type="hidden" name="_captcha" value="false">
-
-                <div class="input-group">
-                    <input type="text" name="name" placeholder="Your Name" required>
-                </div>
-                <div class="input-group">
-                    <input type="email" name="email" placeholder="Your Email" required>
-                </div>
-                <div class="input-group">
-                    <input type="text" name="_subject" placeholder="Subject" required>
-                </div>
-                <div class="input-group">
-                    <textarea name="message" cols="30" rows="5" placeholder="Your Message" required></textarea>
-                </div>
-                <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
-            </form>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer>
         <div class="footer-content wrapper">
-            <p>&copy; 2024 Md Kamran Ansari. All Rights Reserved.</p>
+            <div>
+                <a href="#top" class="logo footer-logo">Kamran<span>.</span></a>
+                <p>&copy; 2026 Md Kamran Ansari. All Rights Reserved.</p>
+            </div>
             <div class="footer-socials">
-                <a href="https://www.linkedin.com/in/kamran-ansari01/" target="_blank"><i
-                        class="fab fa-linkedin-in"></i></a>
-                <a href="https://github.com/Kamran0018" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/kamran-ansari01/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn"><svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub"><svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+                <a href="mailto:mdkamran7506@gmail.com" aria-label="Email"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+                <a href="cv.html" aria-label="View CV"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></a>
             </div>
         </div>
     </footer>
 
+    <!-- Back to top button -->
+    <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+    </a>
+
+    <!-- Toast notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
     <!-- Certificate Modal -->
-    <div id="certModal" class="cert-modal">
-        <span class="close-modal">&times;</span>
-        <img class="cert-modal-content" id="certModalImg">
+    <div id="certModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" hidden>
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-dialog cert-modal-dialog">
+            <div class="modal-header">
+                <h3 id="certModalTitle">Certificate</h3>
+                <button type="button" class="close-modal" data-close-modal aria-label="Close certificate preview">&times;</button>
+            </div>
+            <div class="cert-modal-body">
+                <img class="cert-modal-content" id="certModalImg" src="" alt="Certificate preview">
+            </div>
+        </div>
     </div>
 
-    <script src="script.js?v=1.1"></script>
+    <!-- Project Detail Modal (with Prev/Next navigation!) -->
+    <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-dialog project-modal-dialog">
+            <div class="modal-header">
+                <div>
+                    <span class="project-date" id="projectModalDate"></span>
+                    <h3 id="projectModalTitle"></h3>
+                </div>
+                <button type="button" class="close-modal" data-close-modal aria-label="Close project details">&times;</button>
+            </div>
+            <div class="project-modal-body">
+                <div class="project-modal-image">
+                    <img id="projectModalImg" src="" alt="">
+                </div>
+                <p class="project-modal-subtitle" id="projectModalSubtitle"></p>
+                <div class="project-modal-metrics" id="projectModalMetrics"></div>
+                <h4>Key Highlights</h4>
+                <ul class="project-list" id="projectModalHighlights"></ul>
+                <h4>Tech Stack</h4>
+                <div class="tech-stack" id="projectModalTech"></div>
+                <div class="project-modal-footer">
+                    <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-primary" id="projectModalGithub">
+                        <i class="fab fa-github" aria-hidden="true"></i> Visit GitHub Profile
+                    </a>
+                    <div class="modal-nav-group">
+                        <button type="button" class="btn btn-ghost btn-sm" id="modalPrevProject" aria-label="Previous project">
+                            <i class="fas fa-arrow-left" aria-hidden="true"></i> Prev
+                        </button>
+                        <button type="button" class="btn btn-ghost btn-sm" id="modalNextProject" aria-label="Next project">
+                            Next <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js?v=3.1"></script>
 </body>
 
 </html>

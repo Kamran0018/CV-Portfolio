@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Kamran Ansari — Curriculum Vitae</title>
+    <meta name="description" content="Print-ready CV for Md Kamran Ansari — B.Tech CSE student at Lovely Professional University.">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090d'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='34' fill='%23d4af37'%3EK.%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --accent: #1d3a8a;
+            --text: #111827;
+            --muted: #374151;
+            --border: #cbd5e1;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            color: var(--text);
+            background: #0b0c10;
+            padding: 1.5rem;
+            line-height: 1.42;
+            font-size: 13.5px;
+        }
+
+        .toolbar {
+            max-width: 820px;
+            margin: 0 auto 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .toolbar a,
+        .toolbar button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.6rem 1.15rem;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            transition: 0.2s ease;
+        }
+
+        .btn-back {
+            background: rgba(255, 255, 255, 0.06);
+            color: #f3f4f6;
+        }
+
+        .btn-back:hover {
+            border-color: #d4af37;
+            color: #d4af37;
+        }
+
+        .btn-print {
+            background: #d4af37;
+            color: #09090b;
+            border-color: #d4af37;
+        }
+
+        .btn-print:hover {
+            background: #e5c453;
+        }
+
+        .cv-sheet {
+            max-width: 820px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 2rem 2.25rem;
+            border-radius: 10px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+        }
+
+        .cv-header {
+            border-bottom: 1.5px solid var(--accent);
+            padding-bottom: 0.65rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .cv-header h1 {
+            font-size: 1.9rem;
+            color: var(--accent);
+            letter-spacing: -0.02em;
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-grid {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            flex-wrap: wrap;
+            font-size: 0.88rem;
+        }
+
+        .contact-grid a {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        .cv-section {
+            margin-top: 0.85rem;
+        }
+
+        .cv-section h2 {
+            font-size: 0.92rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 0.18rem;
+            margin-bottom: 0.45rem;
+        }
+
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .skills-table td {
+            padding: 0.14rem 0;
+            vertical-align: top;
+        }
+
+        .skills-table td:first-child {
+            width: 175px;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .entry {
+            margin-bottom: 0.62rem;
+        }
+
+        .entry:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .entry-title {
+            font-weight: 700;
+            color: var(--text);
+        }
+
+        .entry-title a {
+            color: var(--accent);
+            font-weight: 500;
+            text-decoration: underline;
+        }
+
+        .entry-date {
+            font-size: 0.86rem;
+            color: var(--muted);
+            white-space: nowrap;
+        }
+
+        ul {
+            margin: 0.2rem 0 0.2rem 1.2rem;
+        }
+
+        li {
+            margin-bottom: 0.14rem;
+        }
+
+        .tech-line {
+            font-size: 0.89rem;
+            color: var(--muted);
+            margin-top: 0.12rem;
+        }
+
+        .tech-line strong {
+            color: var(--text);
+        }
+
+        .inline-list li {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+            list-style: none;
+            margin-left: -1.2rem;
+            padding-left: 0.75rem;
+            position: relative;
+        }
+
+        .inline-list li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+        .edu-sub {
+            color: var(--muted);
+            font-size: 0.91rem;
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 10mm 12mm;
+            }
+
+            body {
+                background: #ffffff;
+                padding: 0;
+                font-size: 11px;
+                line-height: 1.32;
+            }
+
+            .toolbar {
+                display: none;
+            }
+
+            .cv-sheet {
+                box-shadow: none;
+                border-radius: 0;
+                padding: 0;
+                max-width: 100%;
+            }
+
+            a {
+                color: var(--accent) !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="toolbar">
+        <a href="index.html" class="btn-back">&larr; Back to Portfolio</a>
+        <button type="button" class="btn-print" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <main class="cv-sheet">
+        <header class="cv-header">
+            <h1>Md Kamran Ansari</h1>
+            <div class="contact-grid">
+                <div>
+                    <div><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/kamran-ansari01/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/kamran-ansari01/</a></div>
+                    <div><strong>GitHub:</strong> <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer">https://github.com/Kamran0018</a></div>
+                </div>
+                <div>
+                    <div><strong>Email:</strong> <a href="mailto:mdkamran7506@gmail.com">mdkamran7506@gmail.com</a></div>
+                    <div><strong>Mobile:</strong> <a href="tel:+918709054237">+91-8709054237</a></div>
+                </div>
+            </div>
+        </header>
+
+        <section class="cv-section">
+            <h2>Skills</h2>
+            <table class="skills-table">
+                <tr><td>Languages:</td><td>C++, Python, SQL, Java</td></tr>
+                <tr><td>CS Fundamentals:</td><td>Operating Systems, Computer Networks, DBMS, OOP, DSA</td></tr>
+                <tr><td>Machine Learning:</td><td>Data Preprocessing, EDA, Feature Engineering, Regression, Classification</td></tr>
+                <tr><td>Generative AI:</td><td>RAG, Embeddings, Semantic Search, LangChain, LangGraph, MCP</td></tr>
+                <tr><td>Libraries &amp; Frameworks:</td><td>Scikit-learn, pandas, NumPy, Django, Streamlit, React</td></tr>
+                <tr><td>Databases &amp; Tools:</td><td>MySQL, SQLite, Git, GitHub, Excel, Power BI</td></tr>
+                <tr><td>Soft Skills:</td><td>Problem-Solving, Time Management, Adaptability, Team Collaboration</td></tr>
+            </table>
+        </section>
+
+        <section class="cv-section">
+            <h2>Projects</h2>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-title">TwiggyGenie &ndash; AI-Powered Multi-Agent Food Ordering Assistant | <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+                    <span class="entry-date">Nov 26 &ndash; Dec 26</span>
+                </div>
+                <ul>
+                    <li>Developed an AI-powered food ordering assistant supporting restaurant discovery, menu search, and personalized recommendations across 120+ restaurants and 3,000+ dishes.</li>
+                    <li>Designed a LangGraph-based multi-agent workflow with MCP tool integration, automating restaurant discovery, cart operations, and order-related tasks while targeting 30% faster request handling.</li>
+                    <li>Implemented cart management, order previews, confirmation-based ordering, and budget controls, targeting 40% improved ordering efficiency through conversational interactions.</li>
+                </ul>
+                <p class="tech-line"><strong>Tech Used:</strong> Python, Django, LangGraph, MCP, Groq API, SQLite, SQLAlchemy.</p>
+            </div>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-title">AgentSQL &ndash; AI-Powered Text-to-SQL Data Agent | <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+                    <span class="entry-date">Oct 26 &ndash; Nov 26</span>
+                </div>
+                <ul>
+                    <li>Engineered a LangGraph-based multi-agent workflow to convert natural-language questions into SQL, correct failed queries, and visualize results through Chart.js, targeting 40% faster data retrieval.</li>
+                    <li>Established 3-layer SQL security using SQLGlot AST parsing to restrict SQL injection attempts, unauthorized DDL/DML operations, and dangerous SQL functions, strengthening query validation.</li>
+                    <li>Integrated 5 data sources (CSV, Excel, SQLite, PostgreSQL, and MySQL) with automated query correction, achieving 52/52 passing test cases across the project&rsquo;s test suite.</li>
+                </ul>
+                <p class="tech-line"><strong>Tech Used:</strong> Python, Django, LangGraph, Groq API, SQLAlchemy, SQLGlot, Chart.js.</p>
+            </div>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-title">StudyRAG &ndash; Intelligent Document Research Assistant | <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+                    <span class="entry-date">Aug 26 &ndash; Sep 26</span>
+                </div>
+                <ul>
+                    <li>Architected a Retrieval-Augmented Generation (RAG) system to extract, chunk, and retrieve relevant information from PDF and DOCX documents, reducing manual document-search effort by a target of 50%.</li>
+                    <li>Enabled interactive source citations with document text, page references, and direct PDF links, targeting 95% citation traceability for generated responses.</li>
+                    <li>Introduced an evidence-based confidence scoring mechanism with a 0&ndash;100% score to assess answer support and identify potentially unsupported responses.</li>
+                </ul>
+                <p class="tech-line"><strong>Tech Used:</strong> Python, Django, Groq API, RAG, PyPDF, python-docx, SQLite.</p>
+            </div>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-title">Laptop Price Predictor | <a href="https://github.com/Kamran0018" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+                    <span class="entry-date">Mar 25 &ndash; Apr 25</span>
+                </div>
+                <ul>
+                    <li>Created a Streamlit web application to accurately estimate laptop prices based on RAM, processor, storage, brand, and other hardware specifications using machine learning.</li>
+                    <li>Optimized data preprocessing through PPI calculation, categorical encoding, and feature engineering to improve model input quality, consistency, and prediction reliability.</li>
+                    <li>Deployed a Scikit-learn model for laptop price prediction, achieving an R&sup2; score of 80.73%.</li>
+                </ul>
+                <p class="tech-line"><strong>Tech Used:</strong> Python, Pandas, NumPy, Scikit-learn, Streamlit.</p>
+            </div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Training</h2>
+            <div class="entry">
+                <div class="entry-head">
+                    <div class="entry-title">Fundamentals of Data Structures</div>
+                    <span class="entry-date">Jun 25 &ndash; Jul 25</span>
+                </div>
+                <ul>
+                    <li>Completed intensive Data Structures training covering arrays, linked lists, stacks, queues, and trees.</li>
+                    <li>Improved algorithmic thinking and problem-solving skills through practical implementation and coding exercises.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Certificates</h2>
+            <ul class="inline-list">
+                <li><span><strong>Cloud Computing</strong> | NPTEL</span><span class="entry-date">Nov 25</span></li>
+                <li><span><strong>Oracle Data Platform Certified Associate</strong> | Oracle</span><span class="entry-date">Aug 25</span></li>
+                <li><span><strong>Oracle AI Foundations Associate (2025)</strong> | Oracle</span><span class="entry-date">Sep 24</span></li>
+            </ul>
+        </section>
+
+        <section class="cv-section">
+            <h2>Education</h2>
+            <div class="entry">
+                <div class="entry-head">
+                    <span class="entry-title">Lovely Professional University</span>
+                    <span class="entry-date">Phagwara, Punjab &bull; Aug 23 &ndash; Present</span>
+                </div>
+                <p class="edu-sub">Bachelor of Technology &ndash; Computer Science and Engineering; CGPA: 7.51</p>
+            </div>
+            <div class="entry">
+                <div class="entry-head">
+                    <span class="entry-title">DAV PG College</span>
+                    <span class="entry-date">Siwan, Bihar &bull; Jun 22 &ndash; Mar 23</span>
+                </div>
+                <p class="edu-sub">Intermediate; Percentage: 78</p>
+            </div>
+            <div class="entry">
+                <div class="entry-head">
+                    <span class="entry-title">Don Bosco High School</span>
+                    <span class="entry-date">Siwan, Bihar &bull; Apr 20 &ndash; Mar 21</span>
+                </div>
+                <p class="edu-sub">Matriculation; Percentage: 84</p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        if (new URLSearchParams(window.location.search).get('print') === '1') {
+            window.addEventListener('load', () => window.print());
+        }
+    </script>
+</body>
+
+</html>
